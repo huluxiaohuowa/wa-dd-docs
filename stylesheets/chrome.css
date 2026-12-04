@@ -1,3 +1,8 @@
+/* WA-DD chrome · shared by the portal and the docs pages.
+   Header, drawer, buttons and cards come from the WA family design system
+   (stylesheets/wa-family.css); this file only sets the family accent and
+   tints the family neutrals from the site palette. */
+
 :root {
   --ink: #152636;
   --muted: #506273;
@@ -8,30 +13,31 @@
   --hero-muted: #c4d2df;
   --accent: #a7e3cf;
   --accent-ink: #102e2a;
-  --gutter: clamp(20px, 4.2vw, 64px);
-  --wa-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+
+  /* WA family accent */
+  --wa-accent: #08766a;
+  --wa-accent-hover: #066258;
+  --wa-accent-ink: #ffffff;
+  --wa-accent-soft: #e6f5f0;
+
+  /* WA family neutrals, tinted from the site palette above.
+     The slate colour scheme re-tints them in stylesheets/site.css. */
+  --wa-ink: var(--ink);
+  --wa-body: var(--muted);
+  --wa-muted: var(--muted);
+  --wa-line: var(--line);
+  --wa-surface: var(--white);
+  --wa-canvas: var(--paper);
 }
 
-.wa-shell { width: min(1280px, calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+.wa-shell { width: min(var(--wa-container), calc(100% - 2 * var(--wa-gutter))); margin-inline: auto; }
 
-.wa-header, .wa-footer { font-family: var(--wa-font); line-height: 1.6; }
 .wa-header a, .wa-footer a { text-decoration: none; }
-.wa-header a:focus-visible, .wa-footer a:focus-visible { outline: 2px solid #08766a; outline-offset: 4px; }
-.wa-header { background: var(--white); border-bottom: 1px solid var(--line); }
-.wa-header-inner { display: flex; align-items: center; min-height: 72px; gap: 40px; }
-.wa-brand { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; font-size: 22px; font-weight: 700; letter-spacing: -.04em; }
-.wa-brand img { object-fit: contain; }
-.wa-nav { display: flex; align-items: center; gap: 28px; margin-inline-start: auto; color: var(--muted); font-size: 14px; font-weight: 600; }
-.wa-nav a { padding-block: 12px; white-space: nowrap; }
-.wa-nav a:hover, .wa-footer nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
-
-.wa-header-action { display: inline-flex; justify-content: center; align-items: center; gap: 12px; min-height: 40px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; font-weight: 650; white-space: nowrap; transition: background-color 160ms ease, border-color 160ms ease; }
-.wa-header-action:hover { background: var(--paper); border-color: #bac8d2; }
-.wa-footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-top: 1px solid var(--line); }
+.wa-footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-top: 1px solid var(--line); font-family: var(--wa-font); line-height: 1.6; }
+.wa-footer a:focus-visible { outline: 2px solid #08766a; outline-offset: 4px; }
 .wa-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--muted); font-size: 14px; }
+.wa-footer nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 
 @media (max-width: 600px) {
-  .wa-header-inner { min-height: 0; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; padding-top: 12px; }
-  .wa-nav { order: 1; justify-content: space-between; width: 100%; margin-top: 8px; gap: 12px; }
   .wa-footer { align-items: start; flex-direction: column; gap: 12px; }
 }
