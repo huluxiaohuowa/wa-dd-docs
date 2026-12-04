@@ -12,13 +12,13 @@ hide:
 <div class="wa-downloads" id="wa-downloads">
   <p class="wa-downloads-status" role="status">正在读取最新发布版本...</p>
   <div class="wa-downloads-grid">
-    <a class="wa-download-card" id="wa-vos-package" href="https://github.com/huluxiaohuowa/wa-dd-docs/releases/latest" target="_blank" rel="noopener">
+    <a class="wa-download-card wa-card wa-card--interactive" id="wa-vos-package" href="https://github.com/huluxiaohuowa/wa-dd-docs/releases/latest" target="_blank" rel="noopener">
       <span class="wa-download-title">VOS 应用安装包</span>
       <span class="wa-download-meta">在 ictrek.app / VOS 应用商店中导入安装。</span>
       <span class="wa-download-action">获取安装包 <span aria-hidden="true">↗</span></span>
       <span class="wa-download-name"></span>
     </a>
-    <a class="wa-download-card" id="wa-deploy-package" href="https://github.com/huluxiaohuowa/wa-dd-docs/releases/latest" target="_blank" rel="noopener">
+    <a class="wa-download-card wa-card wa-card--interactive" id="wa-deploy-package" href="https://github.com/huluxiaohuowa/wa-dd-docs/releases/latest" target="_blank" rel="noopener">
       <span class="wa-download-title">独立部署包</span>
       <span class="wa-download-meta">在独立服务器上启动或更新 WA-DD。</span>
       <span class="wa-download-action">获取部署包 <span aria-hidden="true">↗</span></span>
