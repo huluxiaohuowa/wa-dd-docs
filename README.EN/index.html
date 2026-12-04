@@ -308,6 +308,25 @@
   
   
   
+    <li class="md-tabs__item">
+      <a href="../overview/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  WA-DD
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
     
     
       <li class="md-tabs__item">
@@ -731,6 +750,33 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WA-DD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     
     
     
@@ -747,10 +793,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
             
   
   
@@ -768,8 +814,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2139,18 +2185,18 @@
 
 <h1 id="wa-dd">WA-DD</h1>
 <p align="center">
-  <img src="/userguide/images/wa-dd-logo.svg" alt="WA-DD logo" width="140">
+  <img src="../userguide/images/wa-dd-logo.svg" alt="WA-DD logo" width="140">
 </p>
 
 <blockquote>
 <p><strong>Developer</strong>: <a href="https://github.com/huluxiaohuowa">huluxiaohuowa</a> · This project is still under development. For testing access, contact qhulu@outlook.com (only academic/research institutions and universities are accepted; commercial use is not available at this time).</p>
-<p><a href="../">中文文档</a></p>
+<p><a href="../overview/">中文文档</a></p>
 </blockquote>
 <h2 id="an-integrated-molecular-design-workbench-for-drug-discovery">An Integrated Molecular Design Workbench for Drug Discovery</h2>
-<p><img alt="WA-DD main page" src="/userguide/images/wa-dd-workbench-main.jpg" /></p>
+<p><img alt="WA-DD main page" src="../userguide/images/wa-dd-workbench-main.jpg" /></p>
 <p>WA-DD is an integrated molecular design workbench for Computer-Aided Drug Design (CADD) researchers. It unifies target-protein preparation, ligand preparation, molecular docking, molecule generation, FEP/RBFE production free-energy calculation, and interaction analysis in one browser interface.</p>
 <p>From PDB import and ligand-library preparation through Uni-Dock screening, PocketXMol generation, FEP planning, and 3D interaction inspection, WA-DD keeps every intermediate result as a reusable asset—so you can focus on drug design rather than toolchain integration and switching.</p>
-<p><img alt="WA-DD Interaction Analysis Workbench: filter poses, inspect receptor-ligand 3D interactions, and check contacts per residue in one window" src="/userguide/images/interaction-analysis-workbench.jpg" /></p>
+<p><img alt="WA-DD Interaction Analysis Workbench: filter poses, inspect receptor-ligand 3D interactions, and check contacts per residue in one window" src="../userguide/images/interaction-analysis-workbench.jpg" /></p>
 <h3 id="core-values">Core Values</h3>
 <ul>
 <li><strong>Connected workflows</strong>: Available workflows cover protein preparation, ligand preparation, docking, molecule generation, FEP/RBFE production calculation, and interaction analysis</li>
@@ -2210,8 +2256,8 @@
 <li><strong>Agent workbench</strong>: each user has separate conversations, context, and encrypted model configuration, and can choose Pi or Prime per session. Prime runs on the real <code>AgentSession</code> runtime with its built-in terminal tool disabled; both access only the projects, assets, and jobs that user has permission to see through the controlled <code>wa_dd_api</code>.</li>
 <li><strong>Administration, user docs, and automation</strong>: administrators can approve users and manage global jobs. The system-resources view reports host CPU, memory, disk, and GPU state. The Web image converts <code>userguide/*.md</code> into in-app user documentation. API documentation is generated from FastAPI OpenAPI and supports automation chaining with <code>project_id</code>, <code>asset_id</code>, and <code>job_id</code>.</li>
 </ul>
-<p><img alt="WA-DD Administration and System Resources: manage users, files, projects, and global tasks; inspect host CPU, memory, GPU, and disk metrics" src="/userguide/images/admin-system-resources.jpg" /></p>
-<p><img alt="WA-DD Agent / Pi: manage independent sessions and model configurations; invoke CADD workflows within the user's project permissions" src="/userguide/images/agent-pi-overview.jpg" /></p>
+<p><img alt="WA-DD Administration and System Resources: manage users, files, projects, and global tasks; inspect host CPU, memory, GPU, and disk metrics" src="../userguide/images/admin-system-resources.jpg" /></p>
+<p><img alt="WA-DD Agent / Pi: manage independent sessions and model configurations; invoke CADD workflows within the user's project permissions" src="../userguide/images/agent-pi-overview.jpg" /></p>
 <h4 id="planned-no-business-workflow-is-implemented-yet">Planned: no business workflow is implemented yet</h4>
 <ul>
 <li><strong>SAR / Structure-Activity Relationship</strong>: intended for activity tables, R-group analysis, MMPA, SAR visualization, and next-round candidate recommendation.</li>
@@ -2248,8 +2294,8 @@ password: admin123456
 </code></pre>
 <p>New users can submit registration requests from the login page. Admin approval is required before they can use the workbench. Later VOS account integration can use the <code>WA_DD_USER_PROVISION_TOKEN</code> protected endpoint to provision user spaces automatically.</p>
 <h3 id="standalone-docker-deployment-current">Standalone Docker deployment (current)</h3>
-<p>The standalone deployment package is <a href="deploy/">deploy/</a>. <a href="deploy/compose.yaml">deploy/compose.yaml</a> is the only standalone Compose file. Its only profiles are <code>amd</code> (x86_64 CUDA 12.8) and <code>thor</code> (Jetson Thor CUDA 13+); FEP is included as a profile-specific worker service.</p>
-<p>Deployment is handled by <a href="deploy/deploy.sh">deploy/deploy.sh</a>: it queries SWR for the newest tags matching the selected platform and updates <code>images.env</code> in the <strong>existing deployment root</strong>. <code>runtime.env</code> maps persistent runtime state; deploy only reads and validates it and never creates or rewrites it. <a href="deploy/images.env.example">deploy/images.env.example</a> defines only the variable shape. <a href="build_image.sh">build_image.sh</a> builds and pushes images, but never updates a repository or deployment-root image record. CPU components have one Dockerfile each, while GPU components retain separate AMD CUDA 12.8 and Thor CUDA 13+ Dockerfiles. Deployment logic, Compose templates, image variable templates, and default Web environment settings are maintained only under <a href="deploy/">deploy/</a>.</p>
+<p>The standalone deployment package is <a href="https://github.com/huluxiaohuowa/wa-dd/tree/main/deploy/">deploy/</a>. <a href="https://github.com/huluxiaohuowa/wa-dd/blob/main/deploy/compose.yaml">deploy/compose.yaml</a> is the only standalone Compose file. Its only profiles are <code>amd</code> (x86_64 CUDA 12.8) and <code>thor</code> (Jetson Thor CUDA 13+); FEP is included as a profile-specific worker service.</p>
+<p>Deployment is handled by <a href="https://github.com/huluxiaohuowa/wa-dd/blob/main/deploy/deploy.sh">deploy/deploy.sh</a>: it queries SWR for the newest tags matching the selected platform and updates <code>images.env</code> in the <strong>existing deployment root</strong>. <code>runtime.env</code> maps persistent runtime state; deploy only reads and validates it and never creates or rewrites it. <a href="https://github.com/huluxiaohuowa/wa-dd/blob/main/deploy/images.env.example">deploy/images.env.example</a> defines only the variable shape. <a href="https://github.com/huluxiaohuowa/wa-dd/blob/main/build_image.sh">build_image.sh</a> builds and pushes images, but never updates a repository or deployment-root image record. CPU components have one Dockerfile each, while GPU components retain separate AMD CUDA 12.8 and Thor CUDA 13+ Dockerfiles. Deployment logic, Compose templates, image variable templates, and default Web environment settings are maintained only under <a href="https://github.com/huluxiaohuowa/wa-dd/tree/main/deploy/">deploy/</a>.</p>
 <pre><code class="language-bash">cd deploy
 # Edit env.web before first deployment for passwords, ports, and other settings.
 ./deploy.sh --profile amd --root /absolute/path/to/wa-dd-runtime
@@ -2398,7 +2444,7 @@ ln -sfn snapshots/manual &quot;${MODEL_HUB_SHARED_MODELS_PATH}/export/ms/huluxia
   -&gt; file download
 </code></pre>
 <h3 id="user-guides">User guides</h3>
-<p>Module guides are available under <a href="userguide">userguide</a>:</p>
+<p>Module guides are available under <a href="https://github.com/huluxiaohuowa/wa-dd/tree/main/userguide">userguide</a>:</p>
 <ul>
 <li><a href="../userguide/example-1ta2-workflow.EN/">Example 1TA2 full walkthrough</a></li>
 <li><a href="../userguide/project-and-assets.EN/">Projects and assets</a></li>
@@ -2427,7 +2473,7 @@ ln -sfn snapshots/manual &quot;${MODEL_HUB_SHARED_MODELS_PATH}/export/ms/huluxia
 </code></pre>
 <h3 id="source-and-license">Source and License</h3>
 <p>WA-DD currently centers on asset management, protein/ligand preparation, Uni-Dock docking, PocketXMol molecule generation, FEP/RBFE production calculation, and interaction analysis.</p>
-<p>The source code is licensed under <a href="LICENSE">Business Source License 1.1</a>:
+<p>The source code is licensed under <a href="https://github.com/huluxiaohuowa/wa-dd/blob/main/LICENSE">Business Source License 1.1</a>:
 - <strong>Non-commercial use</strong>: permitted for academic research and educational purposes; distribution or commercial use is not allowed
 - <strong>Commercial use</strong>: requires a commercial license from the Licensor
 - <strong>Change terms</strong>: automatically converts to Apache License 2.0 after 2029-07-31</p>
