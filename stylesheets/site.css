@@ -1,0 +1,58 @@
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f8faf9;
+  --md-default-fg-color: #172522;
+  --md-primary-fg-color: #1c4842;
+  --md-primary-bg-color: #fff;
+  --md-typeset-a-color: #20615a;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #183731;
+  --md-primary-bg-color: #edf7f3;
+  --md-typeset-a-color: #81c9bc;
+}
+
+.md-header,
+.md-header--shadow {
+  box-shadow: none;
+}
+
+.md-tabs {
+  border-top: 1px solid rgb(255 255 255 / 16%);
+}
+
+.md-typeset {
+  line-height: 1.75;
+}
+
+.md-typeset h1 {
+  margin-bottom: 0.8em;
+  color: var(--md-default-fg-color);
+  font-size: clamp(1.7rem, 4vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.md-typeset h2 {
+  color: var(--md-default-fg-color);
+  font-weight: 600;
+}
+
+.md-typeset a:not(.headerlink) {
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset a:not(.headerlink):hover {
+  text-decoration: underline;
+}
+
+.md-typeset img {
+  height: auto;
+  border-radius: 8px;
+}
+
+.md-content :focus-visible,
+.md-sidebar :focus-visible {
+  outline: 2px solid var(--md-typeset-a-color);
+  outline-offset: 3px;
+}
